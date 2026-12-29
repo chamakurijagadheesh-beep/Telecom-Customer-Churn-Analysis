@@ -1,6 +1,6 @@
 # Telecom Customer Churn Analysis
 
-**Author:** Jagadheesh Chamakuri  
+**Author:** Jagadheesh C
 **Email:** [chamakurijagadheesh@gmail.com](mailto:chamakurijagadheesh@gmail.com)  
 **Project Type:** Personal Data Analysis Project  
 **Domain:** Telecommunications  
@@ -110,7 +110,7 @@ Python, Data Cleaning, Data Preprocessing, Exploratory Data Analysis (EDA), Pand
 
 ## Author
 
-**Jagadheesh Chamakuri**  
+**Jagadheesh C**  
 Email: [chamakurijagadheesh@gmail.com](mailto:chamakurijagadheesh@gmail.com)
 
 ---
